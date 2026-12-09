@@ -6,7 +6,7 @@
 	"require": {
 		"php": ">=7.4",
 		"automattic/jetpack-config": "^4.0.1",
-		"automattic/jetpack-connection": "^9.20.1",
+		"automattic/jetpack-connection": "^9.20.2-alpha",
 		"automattic/jetpack-feature-flags": "^0.2.1",
 		"automattic/jetpack-premium-analytics": "^0.21.1-alpha",
 		"automattic/jetpack-sync": "^5.8.0-alpha",
