@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Update package dependencies.
+
 ## [0.10.1] - 2026-12-28
 ### Changed
 - Payment status: Show the widget as unavailable on a store that reports only from its own data, since only WordPress.com reports paid and unpaid sales, and show the connect message instead of an error on a store not connected to WordPress.com. [#56375]
