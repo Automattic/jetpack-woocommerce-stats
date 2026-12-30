@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Store performance: Load Items sold with the same request as Net sales and Orders.
 - Top performing products: Read the products from the site's report source, the store's own database included, and say when that source can't serve them instead of showing an error.
 - Update package dependencies.
 
