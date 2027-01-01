@@ -14,6 +14,9 @@ This is an alpha version! The changes listed here are not final.
 - Top performing products: Read the products from the site's report source, the store's own database included, and say when that source can't serve them instead of showing an error.
 - Update package dependencies.
 
+### Fixed
+- Prevent PHP errors by limiting direct access to files.
+
 ## [0.10.1] - 2026-12-28
 ### Changed
 - Payment status: Show the widget as unavailable on a store that reports only from its own data, since only WordPress.com reports paid and unpaid sales, and show the connect message instead of an error on a store not connected to WordPress.com. [#56375]
